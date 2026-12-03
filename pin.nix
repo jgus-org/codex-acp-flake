@@ -1,7 +1,7 @@
 # Auto-managed by `nix run .#update-version`. Manual edits will be overwritten by the next bump.
 {
-  npmDepsHash = "sha256-TRbI+MVEg9jT0e5ZghHV+5RLZvtUfcQ58oQ8uGcYW/k=";
-  sourceHash = "sha256-MIjDOHLWsjh7u9vJ5y12fy19deuV40zfNo4advwMamM=";
-  sourceRev = "71ac83e8f1cef0ebf2d9d4187c534c8005ac2dd2";
-  version = "2.13.0";
+  npmDepsHash = "sha256-df1/kPiZFBEq9Um26Qbo9XaYj2J8BOXQmunCQWquDTo=";
+  sourceHash = "sha256-D8uYd30NRXQYUSBFCi66Oq0iRZXpl8P7nWv2m3+KBig=";
+  sourceRev = "061f9a4a2e463a220d7a3ab2ae5e9732837085ef";
+  version = "1.10.0";
 }
